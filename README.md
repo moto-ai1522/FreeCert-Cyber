@@ -171,6 +171,7 @@ Check them out and take advantage of amazing free resources!
 | AI | Elements of AI | Free online courses about the basics of AI | [Link](https://www.elementsofai.com/) | Unlimited |
 | AI | LinkedIn | Career Essentials in Generative AI by Microsoft and LinkedIn | [Link](https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin) | Unknown |
 | AI | HuggingFace | Free online course and certification for Deep Reinforcement Learning | [Link](https://huggingface.co/learn/deep-rl-course) | Unlimited |
+| Computational Thinking | Wolfram | Wolfram U courses and certificates in computational thinking, math, and data science | [Link](https://www.wolfram.com/wolfram-u/) | Unlimited |
 
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
 
