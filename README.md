@@ -171,6 +171,7 @@ Check them out and take advantage of amazing free resources!
 | AI | Elements of AI | Free online courses about the basics of AI | [Link](https://www.elementsofai.com/) | Unlimited |
 | AI | LinkedIn | Career Essentials in Generative AI by Microsoft and LinkedIn | [Link](https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin) | Unknown |
 | AI | HuggingFace | Free online course and certification for Deep Reinforcement Learning | [Link](https://huggingface.co/learn/deep-rl-course) | Unlimited |
+| C, HTML, CSS, JS, Python, SQL, Flask, etc. | Harvard University | CS50's intensive introduction to computer science by Dr David J Malan; Lectures, projects, and a free certificate from Harvard | [Link](https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science) | Unlimited |
 
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
 
